@@ -21,5 +21,7 @@ I'm a 21-year-old Computer Science student at Leipzig University interested in w
 
 And apparently, my C code was acceptable at least once - my patch for CVE-2026-106553 made it into OpenSSH upstream ([commit 6f9cd19](https://github.com/openssh/openssh-portable/commit/6f9cd19af05aa828d7778cfb047faaed1679e8b7)).
 
+I also reported a correctness bug in SQLite's SUM(), and the fix came with 128-bit integer arithmetic. Bit of an upgrade. [commit 13c5b82](https://github.com/sqlite/sqlite/commit/13c5b8269aa8a3d9fde21dd52f36abd31e403ded)).
+
 - LinkedIn: [Moritz Theile](https://www.linkedin.com/in/moritz-theile-ab0607316)
 - Mail: security@theile.xyz
