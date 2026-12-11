@@ -19,6 +19,7 @@ I'm a 21-year-old Computer Science student at Leipzig University interested in w
 - [Microsoft Security Researcher Acknowledgment](https://msrc.microsoft.com/special-mention) - 2026
 - [MIT Kerberos Security Researcher Acknowledgment](https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt) - 2026
 
+I do not publicly release PoCs, but feel free to reach out via email if you have any questions.
 
 And apparently, my C code was acceptable at least once - my patch for CVE-2026-106553 made it into OpenSSH upstream ([commit 6f9cd19](https://github.com/openssh/openssh-portable/commit/6f9cd19af05aa828d7778cfb047faaed1679e8b7)).
 
