@@ -4,7 +4,7 @@ I'm a 21-year-old Computer Science student at Leipzig University interested in w
 
 ### Security Research
 
-- [CVE-2026-120972](https://www.samba.org/samba/security/CVE-2026-120972.html) - Samba SMB authentication bypass leading to remote code execution
+- [CVE-2026-120972](https://www.samba.org/samba/security/CVE-2026-120972.html) - Samba SMB cross-principal session reauthentication
 - [CVE-2026-106555](https://nvd.nist.gov/vuln/detail/CVE-2026-106555) - OpenSSH GSSAPI cross-authentication state confusion
 - [CVE-2026-106553](https://nvd.nist.gov/vuln/detail/CVE-2026-106553) - OpenSSH GSSAPI credential persistence after failed authentication
 - [CVE-2026-89105](https://nvd.nist.gov/vuln/detail/CVE-2026-89105) - SAP HybridTokenAuthenticator cross-binding authentication bypass
