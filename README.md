@@ -27,6 +27,8 @@ I do not publicly release PoCs, but feel free to reach out via email if you have
 
 And apparently, my C code was acceptable at least once - my patch for CVE-2026-106553 made it into OpenSSH upstream ([commit 6f9cd19](https://github.com/openssh/openssh-portable/commit/6f9cd19af05aa828d7778cfb047faaed1679e8b7)).
 
+Occasionally I give the OpenSSH regression suite something new to test - CVE-2026-161215 got its own regression test ([commit 0a3408e](https://github.com/openssh/openssh-portable/commit/0a3408e9cae351586ce54c86af9d2ecff5e43c1d)).
+
 I also reported a correctness bug in SQLite's SUM(), and the fix came with 128-bit integer arithmetic. Bit of an upgrade. ([commit 13c5b82](https://github.com/sqlite/sqlite/commit/13c5b8269aa8a3d9fde21dd52f36abd31e403ded)).
 
 - LinkedIn: [Moritz Theile](https://www.linkedin.com/in/moritz-theile-ab0607316)
