@@ -1,4 +1,4 @@
-ha## Hi, I'm Moritz
+## Hi, I'm Moritz
 
 I'm a 21-year-old Computer Science student at Leipzig University interested in web applications and cybersecurity :)
 
